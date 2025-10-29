@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+
+# IDE / OS
+.vs/
+*.user
+*.suo
+.DS_Store
+
+# Logs
+*.log
+
+# Cache
+**/.cache/
